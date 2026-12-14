@@ -1,0 +1,4 @@
+enum NoticeFilter {
+  all,
+  unread,
+}

@@ -1,0 +1,137 @@
+{
+  "server_time": "2026-12-14T10:00:00Z",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final examination routine for term 2 has been released. Please check the attachment for full schedule details.",
+      "body_bn": "দ্বিতীয় টার্মের চূড়ান্ত পরীক্ষার রুটিন প্রকাশ করা হয়েছে। বিস্তারিত সূচির জন্য সংযুক্ত ফাইলটি দেখুন।",
+      "published_at": "2 h ago",
+      "is_read": false,
+      "attachment_url": "https://example.com/exam_routine.pdf"
+    },
+    {
+      "id": "n_002",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস সংযুক্ত হয়েছে",
+      "body_en": "A special Math problem-solving live session is scheduled for tomorrow at 4:00 PM.",
+      "body_bn": "আগামীকাল বিকেল ৪:০০ টায় গণিত সমস্যা সমাধানের একটি বিশেষ লাইভ ক্লাস অনুষ্ঠিত হবে।",
+      "published_at": "Yesterday",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_003",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির নোটিশ",
+      "body_en": "The institute will remain closed on Monday for National Victory Day observance.",
+      "body_bn": "জাতীয় বিজয় দিবস উপলক্ষে আগামী সোমবার প্রতিষ্ঠানটি বন্ধ থাকবে।",
+      "published_at": "2 days ago",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি পরিশোধের তাগিদ",
+      "body_en": "Please clear your monthly tuition fees before the 15th of this month to avoid late charges.",
+      "body_bn": "বিলম্ব ফি এড়াতে চলতি মাসের ১৫ তারিখের মধ্যে টিউশন ফি পরিশোধ করুন।",
+      "published_at": "3 days ago",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং প্রস্তুত",
+      "body_en": "Yesterday's English Grammar live class recording is now uploaded to your student portal.",
+      "body_bn": "গতকাল অনুষ্ঠিত ইংরেজি ব্যাকরণ লাইভ ক্লাসের রেকর্ডিং স্টুডেন্ট পোর্টালে আপলোড করা হয়েছে।",
+      "published_at": "3 days ago",
+      "is_read": true,
+      "attachment_url": "https://example.com/recording/eng_01"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Model Test 2 syllabus update",
+      "title_bn": "মডেল টেস্ট ২ সিলেবাস হালনাগাদ",
+      "body_en": "Physics chapter 4 has been included in the upcoming Model Test 2 syllabus.",
+      "body_bn": "আসন্ন মডেল টেস্ট ২-এর সিলেবাসে পদার্থবিজ্ঞান ৪র্থ অধ্যায় অন্তর্ভুক্ত করা হয়েছে।",
+      "published_at": "4 days ago",
+      "is_read": false,
+      "attachment_url": "https://example.com/syllabus_v2.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "Chemistry Lab section change",
+      "title_bn": "রসায়ন ল্যাব সেকশন পরিবর্তন",
+      "body_en": "Group B Chemistry practical class moves from Room 201 to Science Lab 3 starting next week.",
+      "body_bn": "আগামী সপ্তাহ থেকে গ্রুপ বি-এর রসায়ন প্র্যাকটিক্যাল ক্লাস রুম ২০১ থেকে সায়েন্স ল্যাব ৩-এ স্থানান্তরিত হবে।",
+      "published_at": "5 days ago",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Annual Sports Competition Registration",
+      "title_bn": "বার্ষিক ক্রীড়া প্রতিযোগিতা নিবন্ধন",
+      "body_en": "Registrations are now open for football, badminton, and chess competitions. Register before Friday.",
+      "body_bn": "ফুটবল, ব্যাডমিন্টন ও দাবা প্রতিযোগিতার নিবন্ধন শুরু হয়েছে। আগামী শুক্রবারের মধ্যে নিবন্ধন সম্পন্ন করুন।",
+      "published_at": "6 days ago",
+      "is_read": false,
+      "attachment_url": "https://example.com/sports_form"
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Admit Card Download",
+      "title_bn": "এডমিট কার্ড ডাউনলোড",
+      "body_en": "Admit cards for the upcoming Term Final Examinations can now be printed from the portal.",
+      "body_bn": "টার্ম ফাইনাল পরীক্ষার এডমিট কার্ড এখন পোর্টাল থেকে প্রিন্ট করা যাবে।",
+      "published_at": "1 week ago",
+      "is_read": true,
+      "attachment_url": "https://example.com/admit_card"
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Extra Biology Review Session",
+      "title_bn": "জীববিজ্ঞান অতিরিক্ত রিভিশন ক্লাস",
+      "body_en": "An optional review session covering Genetics will take place this Saturday morning at 10 AM.",
+      "body_bn": "জিনতত্ত্ব বিষয়ের উপর একটি ঐচ্ছিক রিভিশন ক্লাস এই শনিবার সকাল ১০টায় অনুষ্ঠিত হবে।",
+      "published_at": "1 week ago",
+      "is_read": false,
+      "attachment_url": null
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library Book Return Notice",
+      "title_bn": "লাইব্রেরির বই ফেরত দেওয়ার নোটিশ",
+      "body_en": "All library books borrowed before November 30 must be returned by December 20.",
+      "body_bn": "৩০ নভেম্বরের আগে সংগৃহীত সকল লাইব্রেরির বই ২০ ডিসেম্বরের মধ্যে ফেরত দেওয়া আবশ্যক।",
+      "published_at": "2 weeks ago",
+      "is_read": true,
+      "attachment_url": null
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Campus Wi-Fi Maintenance",
+      "title_bn": "ক্যাম্পাস ওয়াই-ফাই রক্ষণাবেক্ষণ",
+      "body_en": "Campus network servers will undergo maintenance this Sunday from 2 AM to 6 AM.",
+      "body_bn": "আগামী রোববার রাত ২টা থেকে সকাল ৬টা পর্যন্ত ক্যাম্পাস নেটওয়ার্ক সার্ভারের রক্ষণাবেক্ষণ চলবে।",
+      "published_at": "2 weeks ago",
+      "is_read": true,
+      "attachment_url": null
+    }
+  ]
+}
