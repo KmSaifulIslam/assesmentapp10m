@@ -1,3 +1,15 @@
+// Workaround for AGP AndroidLocationsException when ANDROID_PREFS_ROOT and ANDROID_USER_HOME are both set in the OS environment
+try {
+    val peClass = Class.forName("java.lang.ProcessEnvironment")
+    val envField = peClass.getDeclaredField("theEnvironment")
+    envField.isAccessible = true
+    val map = envField.get(null) as MutableMap<*, *>
+    val keysToRemove = map.keys.filter { it.toString() == "ANDROID_PREFS_ROOT" }
+    for (k in keysToRemove) {
+        map.remove(k)
+    }
+} catch (_: Throwable) {}
+
 pluginManagement {
     val flutterSdkPath =
         run {
